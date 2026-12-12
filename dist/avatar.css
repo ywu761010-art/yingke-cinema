@@ -1,0 +1,28 @@
+header .avatar{display:inline-flex;flex:none}
+.avatar:hover,.avatar:focus-visible{outline:2px solid #ff4854;outline-offset:3px}
+@media(min-width:761px) and (max-width:950px){.tools{gap:12px}.tools .search input{width:108px}nav{gap:16px;margin-left:20px}}
+@media(max-width:760px){.tools .avatar{width:32px;height:32px}.tools{gap:10px}.tools .search input{width:clamp(60px,21vw,140px)}}
+@media(max-width:390px){.tools{gap:7px}.tools .search{padding:0 6px}.tools .search input{width:16vw}#logo{gap:4px;font-size:18px;letter-spacing:1px}#logo svg{width:25px}.tools .avatar{width:28px;height:28px}}
+#profile{width:min(408px,94vw);padding:20px 24px;background:#191c22;border:1px solid #ffffff12;max-height:92dvh}
+#profile .top{padding:0;margin-bottom:15px}
+#profile h2{font-size:19px}
+#profile .top button{color:#ccd0d8;padding:4px}
+#profile canvas{display:block;width:min(176px,40vw,28dvh);height:auto;margin:auto;border-radius:50%;touch-action:none;cursor:grab;outline:2px solid #ffffff42;outline-offset:2px;background:#272b33}
+#profile canvas:active{cursor:grabbing}
+#profile canvas:focus-visible{outline-color:#ff4b58}
+#profile p{text-align:center;color:#afb5c1;font-size:13px;margin:13px 0 9px}
+#profile .zoom{display:flex;gap:14px;justify-content:center;align-items:center;color:#dce0e6;font-size:14px}
+#profile input[type=range]{width:56%;accent-color:#ff4554;cursor:pointer}
+#profile .faces{display:flex;justify-content:space-between;margin:19px 3px}
+#profile .faces button{width:clamp(32px,10vw,44px);aspect-ratio:1;border-radius:50%;background-size:cover;background-position:center}
+#profile .faces [aria-pressed=true]{outline:2px solid #ff4653;outline-offset:3px}
+#profile .choices{display:flex;justify-content:center;gap:24px}
+#profile .choices button{font-size:14px;color:#e6e9ef;padding:6px 0}
+#profile .choices svg{width:17px;height:17px}
+#profile .choices button:hover{color:#ff7180}
+#profile .actions{margin-top:17px}
+#profile .actions button{flex:1;background:#ffffff10;border:0;height:42px;padding:0 10px}
+#profile .actions .apply{background:#f73848}
+#profile .apply:disabled{opacity:.55;cursor:wait}
+#profile .err{color:#ff8791}
+#profile .err:empty{display:none}

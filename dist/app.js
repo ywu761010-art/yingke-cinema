@@ -97,5 +97,5 @@ dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
 input.oninput=()=>{render();window.scrollTo(0,0)}
 $('#logo').onclick=()=>{slide=0;go()}
 $('[data-i=history]').onclick=()=>go('观看历史')
-$('[data-i=save]').onclick=$('.avatar').onclick=()=>go('我的收藏')
+$('[data-i=save]').onclick=()=>go('我的收藏')
 render()
